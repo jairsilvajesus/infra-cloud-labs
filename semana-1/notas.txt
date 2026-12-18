@@ -1,1 +1,2 @@
 Dia 3 - navegacao basica
+Dia 6 - ps systemctl jornalctl htop man less
